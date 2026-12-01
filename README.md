@@ -1,8 +1,11 @@
 # Python for GIS
 
-**Student:** Sophia Rooney
-**Course:** GIST 604B – Open Source GIS
-**Module:** Module 3 - Python for GIS 
+**Student:** Sophia Rooney  
+
+**Course:** GIST 604B – Open Source GIS  
+
+**Module:** Module 3 - Python for GIS  
+
 **University of Arizona**
 
 ## Project Description
